@@ -1,0 +1,60 @@
+
+package com.soap.integration.wsdl;
+
+import jakarta.xml.bind.annotation.*;
+
+
+/**
+ * <p>Java class for anonymous complex type</p>.
+ * 
+ * <p>The following schema fragment specifies the expected content contained within this class.</p>
+ * 
+ * <pre>{@code
+ * <complexType>
+ *   <complexContent>
+ *     <restriction base="{http://www.w3.org/2001/XMLSchema}anyType">
+ *       <sequence>
+ *         <element name="sISOCurrencyCode" type="{http://www.w3.org/2001/XMLSchema}string"/>
+ *       </sequence>
+ *     </restriction>
+ *   </complexContent>
+ * </complexType>
+ * }</pre>
+ * 
+ * 
+ */
+@XmlAccessorType(XmlAccessType.FIELD)
+@XmlType(name = "", propOrder = {
+    "sisoCurrencyCode"
+})
+@XmlRootElement(name = "CountriesUsingCurrency")
+public class CountriesUsingCurrency {
+
+    @XmlElement(name = "sISOCurrencyCode", required = true)
+    protected String sisoCurrencyCode;
+
+    /**
+     * Gets the value of the sisoCurrencyCode property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link String }
+     *     
+     */
+    public String getSISOCurrencyCode() {
+        return sisoCurrencyCode;
+    }
+
+    /**
+     * Sets the value of the sisoCurrencyCode property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link String }
+     *     
+     */
+    public void setSISOCurrencyCode(String value) {
+        this.sisoCurrencyCode = value;
+    }
+
+}
